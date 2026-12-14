@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Chess Assistant",
+      "hasCanvas": false,
+      "bodyTextLen": 3206,
+      "bodyTextHash": "d10db4951fab0aa071a27ec71738c4f3fdfd35c20bcbb0d0f4ee397396225f21",
+      "bodyTextPrefix": "Chess Assistant Main Download FAQ ENGINE TRUTH, HUMAN CONTEXT Kn",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Chess Assistant",
+      "hasCanvas": false,
+      "bodyTextLen": 3188,
+      "bodyTextHash": "01aed94e1848e83caa61348ed29ca962e4fcda502081a138906d1e815157b879",
+      "bodyTextPrefix": "Chess Assistant ENGINE TRUTH, HUMAN CONTEXT Know the best move. ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
